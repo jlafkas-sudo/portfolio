@@ -26,7 +26,7 @@ I am a senior at the University of Delaware majoring in Financial Technology (Fi
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
-
+- [My second project](projects/project-2.md)
 ## Contact
 
 - LinkedIn: (paste your LinkedIn link here, or delete this line)
